@@ -17,16 +17,20 @@
   <link rel="alternate" type="application/rss+xml" title="Field Notes" href="/field-notes/feed.xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/site.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="container">
-      <a class="brand" href="/">Avi <span>Presberg</span></a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="masthead-id" href="/">
+        <span class="masthead-name">Avi Presberg</span>
+        <span class="masthead-role">Executive Director, Monroe County Democratic Committee</span>
+      </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav class="site-nav" id="site-nav" aria-label="Main">
+      <nav class="tabs" id="site-nav" aria-label="Main">
         <ul>
           <li><a href="/">Home</a></li>
           <li><a href="/about/">About</a></li>
@@ -39,14 +43,14 @@
   </header>
 
   <main id="main">
-    <article>
-      <div class="container post-header">
+    <article class="block" style="padding-top:0">
+      <div class="wrap post-header">
         <a class="back-link" href="/field-notes/">&larr; All Field Notes</a>
-        <p><span class="tag">Essay</span></p>
+        <div><span class="note-tag essay">Essay</span></div>
         <h1>Nine Weeks In...</h1>
         <p class="meta"><time datetime="2025-09-13">September 13, 2025</time> &middot; Avi Presberg</p>
       </div>
-      <div class="container">
+      <div class="wrap">
         <div class="post-body">
           <figure class=""><img src="/assets/img/field-notes/1000004884.jpg" alt="Nine Weeks In..." loading="lazy"></figure>
           <p>Building Systems, Creating Opportunities, and Asking for Your Support! </p>
@@ -62,20 +66,18 @@
     </article>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <p>&copy; <span id="year">2026</span> Avi Presberg. All rights reserved. Thanks for visiting my site!</p>
-      <ul>
-        <li><a href="https://www.linkedin.com/in/avraham-presberg" rel="me noopener" target="_blank">LinkedIn</a></li>
-        <li><a href="mailto:avi.presberg@gmail.com">Email</a></li>
-        <li><a href="/contact-me/">Contact</a></li>
-      </ul>
+  <footer>
+    <div class="wrap">
+      <div class="stamp">
+        <div class="stamp-links">
+          <a href="https://www.linkedin.com/in/avraham-presberg" target="_blank" rel="me noopener">LinkedIn</a>
+          <a href="https://calendly.com/monroedemocrats/45min" target="_blank" rel="noopener">Schedule a call</a>
+          <a href="/field-notes/">Field Notes</a>
+          <a href="/contact-me/">Contact</a>
+        </div>
+        <div class="stamp-meta">&copy; <span data-year>2026</span> Avi Presberg &middot; Rochester, NY</div>
+      </div>
     </div>
   </footer>
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-    const t = document.querySelector(".nav-toggle"), n = document.getElementById("site-nav");
-    t.addEventListener("click", () => { const o = n.classList.toggle("open"); t.setAttribute("aria-expanded", o); });
-  </script>
 </body>
 </html>

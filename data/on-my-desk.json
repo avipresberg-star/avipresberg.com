@@ -1,0 +1,14 @@
+{
+  "_readme": "On My Desk strip on the homepage. Only the newest item with status \"approved\" is shown. Add proposals with status \"pending\" through a pull request; Avi approves by changing status to \"approved\" (with approved_on) and merging. If no item is approved, the strip is hidden.",
+  "items": [
+    {
+      "id": "sample-1",
+      "status": "pending",
+      "text": "Sample only, not shown on the site. Replace with a one-line update once Avi approves it.",
+      "proposed_by": "Claude",
+      "proposed_on": "2026-11-30",
+      "approved_on": null,
+      "source": null
+    }
+  ]
+}

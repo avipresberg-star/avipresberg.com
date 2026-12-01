@@ -21,17 +21,35 @@ URLs match the old GoDaddy site, so existing links keep working.
 
 ## Editing
 
-Each page is a standalone `index.html`. The header and footer are repeated in every page, so a nav change means editing all five pages plus `404.html`.
+Each page is a standalone `index.html`; shared styles live in `assets/css/style.css` and shared behavior in `assets/js/site.js`. The masthead and footer repeat on every page, so a nav or footer change means editing every page.
 
-Field Notes posts live at `field-notes/f/<slug>/index.html`, the same URLs the GoDaddy blog used. To add a post, copy an existing post folder, change the title, date, tag and body, then add a matching card to the top of the list in `field-notes/index.html`, and add the post to `field-notes/feed.xml` and `sitemap.xml`. Post images go in `assets/img/field-notes/`.
+Field Notes posts live at `field-notes/f/<slug>/index.html`, the same URLs the GoDaddy blog used. To add a post, copy an existing post folder, change the title, date, tag and body, then add a matching row to the top of the list in `field-notes/index.html` (and to the homepage list if it should appear there), plus `field-notes/feed.xml` and `sitemap.xml`. Post images go in `assets/img/field-notes/`.
 
-Preview locally:
+## Approval-gated sections
 
-```
-python -m http.server 8000
-```
+Two homepage sections are driven by JSON and only ever show entries Avi has approved:
 
-Then open http://localhost:8000.
+| Section | File | What renders |
+|---|---|---|
+| On My Desk (one-line strip under the hero) | `data/on-my-desk.json` | The newest item with `"status": "approved"` |
+| Current Work (ledger) | `data/current-work.json` | Every item with `"status": "approved"`, sorted by `order` |
+
+Rules:
+
+1. Proposals are added with `"status": "pending"` on a branch and opened as a pull request. Never commit straight to `main`.
+2. Avi approves by setting `"status": "approved"` and `approved_on`, then merging. Merging is the approval.
+3. Anything not `approved` (pending, retired) stays in the file but never shows. If nothing is approved, the section is hidden.
+4. Keep entries short, first person, and free of em or en dashes.
+
+## Election countdown
+
+The countdown in `assets/js/site.js` calculates New York State dates on its own: the primary on the fourth Tuesday in June and the general election on the Tuesday after the first Monday in November (Election Law 8-100), polls 6 AM to 9 PM Eastern. If the Legislature moves the primary (for example a separate presidential primary), update `electionsFor()`. Village, school board, fire district and other local elections are intentionally not counted; the site tells visitors to look those up.
+
+## Ideas parked for later
+
+- Newsletter sign-up (needs a real mailing list first)
+- Public email address (removed for now; contact runs through Calendly and LinkedIn)
+- Guestbook or message board (needs a small backend and moderation)
 
 ## Deploying
 

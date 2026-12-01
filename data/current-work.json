@@ -1,0 +1,45 @@
+{
+  "_readme": "Current Work ledger on the homepage. Only items with status \"approved\" are shown, sorted by order. Changes go through a pull request; Avi approves by merging. Items set to \"pending\" or \"retired\" never render. If no item is approved, the section is hidden.",
+  "items": [
+    {
+      "id": "campaign-school",
+      "status": "approved",
+      "order": 1,
+      "label": "Training",
+      "title": "Campaign School and Campaign-in-a-Box",
+      "text": "Training programs that help candidates and staff run stronger, more professional campaigns across the county.",
+      "link": "https://monroedemocrats.com",
+      "approved_on": "2026-11-30"
+    },
+    {
+      "id": "volunteer-intern-pipeline",
+      "status": "approved",
+      "order": 2,
+      "label": "Capacity",
+      "title": "Volunteer and Intern Pipeline",
+      "text": "Systems for engagement across communications, field, and event planning, so opportunities are actually accessible, not just available.",
+      "link": null,
+      "approved_on": "2026-11-30"
+    },
+    {
+      "id": "donor-programs",
+      "status": "approved",
+      "order": 3,
+      "label": "Sustainability",
+      "title": "Donor and Fundraising Programs",
+      "text": "Recurring giving and major events that keep the Party's work funded year-round.",
+      "link": null,
+      "approved_on": "2026-11-30"
+    },
+    {
+      "id": "mcyd-chapter-of-the-year",
+      "status": "approved",
+      "order": 4,
+      "label": "Recognition",
+      "title": "Monroe County Young Democrats: Chapter of the Year",
+      "text": "Honored by young Democrats statewide for the chapter I helped rebuild as president.",
+      "link": "/field-notes/f/keeping-new-york-blue-one-relationship-at-a-time/",
+      "approved_on": "2026-11-30"
+    }
+  ]
+}

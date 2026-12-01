@@ -11,22 +11,26 @@
   <meta property="og:title" content="About | Avi Presberg">
   <meta property="og:description" content="Avi Presberg&#x27;s story: Highland Park roots, Genesee Community Charter School, School of the Arts, American University, the Board of Elections, and the Monroe County Democratic Committee.">
   <meta property="og:url" content="https://avipresberg.com/about/">
-  <meta property="og:image" content="https://avipresberg.com/assets/img/avi-headshot.jpg">
+  <meta property="og:image" content="https://avipresberg.com/assets/img/headshot-arms.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="application/rss+xml" title="Field Notes" href="/field-notes/feed.xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/site.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="container">
-      <a class="brand" href="/">Avi <span>Presberg</span></a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="masthead-id" href="/">
+        <span class="masthead-name">Avi Presberg</span>
+        <span class="masthead-role">Executive Director, Monroe County Democratic Committee</span>
+      </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav class="site-nav" id="site-nav" aria-label="Main">
+      <nav class="tabs" id="site-nav" aria-label="Main">
         <ul>
           <li><a href="/">Home</a></li>
           <li><a href="/about/" aria-current="page">About</a></li>
@@ -40,18 +44,18 @@
 
   <main id="main">
     <section class="page-hero">
-      <div class="container">
-        <p class="eyebrow">About me</p>
-        <h1>My background</h1>
+      <div class="wrap">
+        <div class="label">About Me</div>
+        <h1>My Background</h1>
         <p class="lede">Rochester born and raised, shaped by community, and focused on making government work better for the people it serves.</p>
       </div>
     </section>
 
-    <section>
-      <div class="container about-grid">
+    <section class="block">
+      <div class="wrap bio-grid">
         <div class="sticky">
-          <div class="photo photo-tall"><img src="/assets/img/avi-headshot.jpg" alt="Portrait of Avi Presberg" width="1157" height="1200"></div>
-          <div class="btn-row"><a class="btn btn-navy" href="https://www.linkedin.com/in/avraham-presberg" target="_blank" rel="noopener">LinkedIn</a><a class="btn btn-navy" href="/education/">Education</a></div>
+          <div class="photo-well"><img src="/assets/img/headshot-front.jpg" alt="Portrait of Avi Presberg" width="1334" height="1400"></div>
+          <div class="cta-row"><a class="btn" href="https://www.linkedin.com/in/avraham-presberg" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="/education/">Education</a></div>
         </div>
         <div class="prose">
           <p>Born in Rochester, NY, in the Highland Park neighborhood, my early life centered around the values of community and connection, principles instilled by my family and nurtured through active participation in a vibrant Jewish community.</p>
@@ -68,29 +72,29 @@
       </div>
     </section>
 
-    <section class="cta-band">
-      <div class="container">
-        <h2>Reach out to learn more!</h2>
-        <p>I am always available to schedule a coffee or a phone call.</p>
-        <div class="btn-row" style="justify-content:center"><a class="btn btn-primary" href="/contact-me/">Get in touch</a></div>
+    <section class="voter">
+      <div class="wrap">
+        <div>
+          <h2>Not sure you're registered?</h2>
+          <p>Check your registration, party enrollment, and poll site with the New York State Board of Elections voter lookup.</p>
+        </div>
+        <a class="btn" href="https://voterlookup.elections.ny.gov/" target="_blank" rel="noopener">Check registration</a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <p>&copy; <span id="year">2026</span> Avi Presberg. All rights reserved. Thanks for visiting my site!</p>
-      <ul>
-        <li><a href="https://www.linkedin.com/in/avraham-presberg" rel="me noopener" target="_blank">LinkedIn</a></li>
-        <li><a href="mailto:avi.presberg@gmail.com">Email</a></li>
-        <li><a href="/contact-me/">Contact</a></li>
-      </ul>
+  <footer>
+    <div class="wrap">
+      <div class="stamp">
+        <div class="stamp-links">
+          <a href="https://www.linkedin.com/in/avraham-presberg" target="_blank" rel="me noopener">LinkedIn</a>
+          <a href="https://calendly.com/monroedemocrats/45min" target="_blank" rel="noopener">Schedule a call</a>
+          <a href="/field-notes/">Field Notes</a>
+          <a href="/contact-me/">Contact</a>
+        </div>
+        <div class="stamp-meta">&copy; <span data-year>2026</span> Avi Presberg &middot; Rochester, NY</div>
+      </div>
     </div>
   </footer>
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-    const t = document.querySelector(".nav-toggle"), n = document.getElementById("site-nav");
-    t.addEventListener("click", () => { const o = n.classList.toggle("open"); t.setAttribute("aria-expanded", o); });
-  </script>
 </body>
 </html>

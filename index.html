@@ -11,22 +11,26 @@
   <meta property="og:title" content="Avi Presberg">
   <meta property="og:description" content="Avi Presberg, Executive Director of the Monroe County Democratic Committee. Inclusive, transparent, effective leadership and civic engagement in Rochester, NY.">
   <meta property="og:url" content="https://avipresberg.com/">
-  <meta property="og:image" content="https://avipresberg.com/assets/img/avi-headshot.jpg">
+  <meta property="og:image" content="https://avipresberg.com/assets/img/headshot-arms.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="application/rss+xml" title="Field Notes" href="/field-notes/feed.xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/site.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="container">
-      <a class="brand" href="/">Avi <span>Presberg</span></a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="masthead-id" href="/">
+        <span class="masthead-name">Avi Presberg</span>
+        <span class="masthead-role">Executive Director, Monroe County Democratic Committee</span>
+      </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav class="site-nav" id="site-nav" aria-label="Main">
+      <nav class="tabs" id="site-nav" aria-label="Main">
         <ul>
           <li><a href="/" aria-current="page">Home</a></li>
           <li><a href="/about/">About</a></li>
@@ -39,95 +43,179 @@
   </header>
 
   <main id="main">
-    <section class="hero has-bg">
-      <div class="container hero-grid">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="photo-well" id="photo-well"><img src="/assets/img/headshot-arms.jpg" alt="Avi Presberg" width="1233" height="1400"></div>
         <div>
-          <p class="eyebrow">Rochester, New York</p>
+          <div class="label">Rochester, NY</div>
           <h1>Avi Presberg</h1>
-          <p class="lede">Thank you for coming to my website. I am excited to share my background and values with you.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="/about/">Learn more</a>
-            <a class="btn btn-ghost" href="/contact-me/">Contact me</a>
-          </div>
-        </div>
-        <div class="hero-photo"><img src="/assets/img/avi-headshot.jpg" alt="Portrait of Avi Presberg" width="1157" height="1200"></div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container grid-2">
-        <div class="photo photo-tall"><img src="/assets/img/avi-speaking.jpg" alt="Avi Presberg speaking into a microphone at an outdoor rally" width="795" height="1200" loading="lazy"></div>
-        <div class="prose">
-          <p class="eyebrow">About me</p>
-          <h2>Get to know me!</h2>
-          <p>I believe that inclusive, transparent, and effective leadership strengthens our community. Engaged citizens hold the government accountable and drive meaningful change. Strong networks create opportunities for participation, advocate for fair representation, and inspire the next generation to take action.</p>
-          <p>My goal is to be a positive force in the community because through community building anything is possible. Growing up in strong communities with outstanding leaders inspired me to follow in their footsteps.</p>
-          <p>My career goal is to increase the capacity of the government to serve the public fairly and efficiently.</p>
-          <div class="card" style="margin-top:1.5rem">
-            <p class="eyebrow" style="margin-bottom:.4rem">Current role</p>
-            <h3>Executive Director, Monroe County Democratic Committee</h3>
-            <p>I currently serve as Executive Director of the Monroe County Democratic Committee, a role I've held since July 2025. My work is building the systems, training, and fundraising the Party runs on, including Campaign School, our volunteer and intern pipeline, and the donor programs that keep this work sustainable. Learn more about us at <a href="https://monroedemocrats.com" target="_blank" rel="noopener">MonroeDemocrats.com</a>.</p>
+          <p class="role-line">Executive Director, Monroe County Democratic Committee</p>
+          <p>I believe <span class="emph">inclusive, transparent, effective leadership</span> is what strengthens a community, and that <span class="emph">engaged citizens are what hold government accountable</span> to it. That belief has shaped every step of my career in local civic work.</p>
+          <p>I currently serve as <span class="emph">Executive Director of the Monroe County Democratic Committee</span>, a role I've held since July 2025. That means building the systems, training, and fundraising the Party runs on: a growing <span class="emph">volunteer and intern pipeline</span>, programs like <span class="emph">Campaign School and Campaign-in-a-Box</span>, and the donor relationships that keep this work sustainable year after year.</p>
+          <p>None of that started in 2025, though. It started in <span class="emph">Rochester's Highland Park neighborhood</span> and ran through the Genesee Community Charter School, School of the Arts, American University, and the Monroe County Board of Elections before it got here.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="/about/">Read the full story</a>
+            <a class="btn" href="/field-notes/">Field Notes</a>
           </div>
         </div>
       </div>
     </section>
 
-    <div class="banner-img" role="img" aria-label="Watercolor of the Rochester skyline over the Highland Park reservoir"></div>
+    <section class="desk-strip" id="desk-strip" hidden>
+      <div class="wrap">
+        <span class="desk-dot" aria-hidden="true"></span>
+        <span class="label">On My Desk</span>
+        <span class="desk-text" id="desk-text"></span>
+      </div>
+    </section>
 
-    <section class="section-soft">
-      <div class="container grid-2">
+    <hr class="rule">
+
+    <section class="block" id="elections">
+      <div class="wrap countdown-grid reveal">
         <div>
-          <p class="eyebrow">My background</p>
-          <h2>From Highland Park to the Party</h2>
+          <div class="label">Next Election Day</div>
+          <p class="next-name" id="next-name" style="margin:.6rem 0 0">&nbsp;</p>
+          <p class="next-meta" id="next-date">&nbsp;</p>
+          <div class="tally" id="tally">
+            <div class="tally-cell"><span class="tally-num" id="t-days">--</span><span class="tally-unit">Days</span></div>
+            <div class="tally-cell"><span class="tally-num" id="t-hours">--</span><span class="tally-unit">Hours</span></div>
+            <div class="tally-cell"><span class="tally-num" id="t-mins">--</span><span class="tally-unit">Minutes</span></div>
+            <div class="tally-cell"><span class="tally-num" id="t-secs">--</span><span class="tally-unit">Seconds</span></div>
+          </div>
+          <p class="next-meta" id="polls-status">Counting down to polls opening at 6 AM Eastern.</p>
         </div>
-        <div class="prose">
-          <p>I believe inclusive, transparent, effective leadership is what strengthens a community, and that engaged citizens are what hold government accountable to it. That belief has shaped every step of my career in local civic work.</p>
-          <p>I currently serve as Executive Director of the Monroe County Democratic Committee, a role I've held since July 2025. That means building the systems, training, and fundraising the Party runs on.</p>
-          <p>None of that started in 2025, though. It started in Rochester's Highland Park neighborhood and ran through the Genesee Community Charter School, School of the Arts, American University, and the Monroe County Board of Elections before it got here. Read the full story to see how it all connects.</p>
-          <div class="btn-row" style="margin-top:1rem">
-            <a class="btn btn-navy" href="/about/">Read more about my background</a>
-            <a class="btn btn-navy" href="https://www.linkedin.com/in/avraham-presberg" target="_blank" rel="noopener">LinkedIn</a>
+        <div>
+          <div class="label" style="margin-bottom:.6rem">New York State calendar</div>
+          <div class="elections-table" id="elections-table"></div>
+          <div class="local-note">
+            <strong>The primary shown is the New York State primary,</strong> held the fourth Tuesday in June unless the Legislature changes the date. Village, school board, fire district, library, and other local elections happen at other times under their own rules, so always look those up directly. Check the <a href="https://www.monroecounty.gov/elections" target="_blank" rel="noopener">Monroe County Board of Elections</a> or the <a href="https://elections.ny.gov/" target="_blank" rel="noopener">New York State Board of Elections</a> for official dates, early voting, and absentee details.
           </div>
         </div>
       </div>
     </section>
 
-    <section>
-      <div class="container">
-        <p class="eyebrow">Field Notes</p>
-        <h2>Recent writing</h2>
-        <ul class="post-grid" style="margin-top:1.5rem">
-          <li data-kind="Essay"><a class="post-card" href="/field-notes/f/keeping-new-york-blue-one-relationship-at-a-time/"><div class="thumb"><img src="/assets/img/field-notes/img-1162.jpg" alt="" loading="lazy"></div><div class="body"><span class="tag">Essay</span> <span class="date">July 31, 2026</span><h3>Keeping New York Blue, One Relationship at a Time</h3><p>Right now, I am sitting in the Adirondacks, wine in hand, trying to soak up a few more hours of quiet before I get in the car and head down to Long Island for the New York...</p></div></a></li>
-          <li data-kind="Essay"><a class="post-card" href="/field-notes/f/nine-weeks-in-building-systems-creating-opportunities-and-aski/"><div class="thumb"><img src="/assets/img/field-notes/1000004884.jpg" alt="" loading="lazy"></div><div class="body"><span class="tag">Essay</span> <span class="date">September 13, 2025</span><h3>Nine Weeks In...</h3><p>Building Systems, Creating Opportunities, and Asking for Your Support!</p></div></a></li>
-          <li data-kind="Essay"><a class="post-card" href="/field-notes/f/end-of-chapter/"><div class="thumb"><img src="/assets/img/field-notes/boe.jpg" alt="" loading="lazy"></div><div class="body"><span class="tag">Essay</span> <span class="date">July 11, 2025</span><h3>End of Chapter</h3><p>Hot Take of the Day: Sometimes, stepping back is the most strategic thing you can do.</p></div></a></li>
-        </ul>
-        <p style="margin-top:1.5rem"><a href="/field-notes/">See all Field Notes &rarr;</a></p>
+    <section class="block block-raised" id="current-work" hidden>
+      <div class="wrap">
+        <div class="block-head reveal">
+          <h2>Current Work</h2>
+          <span class="label">2025 to present</span>
+        </div>
+        <div class="ledger reveal" id="work-ledger"></div>
       </div>
     </section>
 
-    <section class="cta-band">
-      <div class="container">
-        <h2>Reach out to learn more!</h2>
-        <p>I am always available to schedule a coffee or a phone call.</p>
-        <div class="btn-row" style="justify-content:center"><a class="btn btn-primary" href="/contact-me/">Get in touch</a></div>
+    <section class="block" id="get-involved">
+      <div class="wrap">
+        <div class="block-head reveal">
+          <h2>Get Involved</h2>
+          <span class="label">Monroe County and beyond</span>
+        </div>
+        <p class="block-lede reveal">There is a place for everyone in this work, whether you have an hour a month or want to run for office.</p>
+        <div class="involve-grid reveal">
+          <div class="involve-card">
+            <span class="label">Volunteer</span>
+            <h3>Show up with the Monroe County Democrats</h3>
+            <p>Phone banks, canvasses, events, and office work. The volunteer pipeline matches what you like doing with what campaigns need.</p>
+            <a class="go" href="https://monroedemocrats.com" target="_blank" rel="noopener">MonroeDemocrats.com</a>
+          </div>
+          <div class="involve-card">
+            <span class="label">Intern</span>
+            <h3>Learn how campaigns really run</h3>
+            <p>Interns work across communications, field, data, and event planning, with real responsibility and real mentorship.</p>
+            <a class="go" href="https://monroedemocrats.com" target="_blank" rel="noopener">Ask about internships</a>
+          </div>
+          <div class="involve-card">
+            <span class="label">Train</span>
+            <h3>Campaign School</h3>
+            <p>For candidates, campaign staff, and anyone curious about how campaigns work, from messaging to fundraising to field.</p>
+            <a class="go" href="https://monroedemocrats.com" target="_blank" rel="noopener">Find upcoming sessions</a>
+          </div>
+          <div class="involve-card">
+            <span class="label">Under 36</span>
+            <h3>Young Democrats</h3>
+            <p>The Monroe County Young Democrats, statewide Chapter of the Year, and the New York State Young Democrats connect young organizers across all 62 counties.</p>
+            <a class="go" href="https://nysyd.org" target="_blank" rel="noopener">NYSYD.org</a>
+          </div>
+          <div class="involve-card">
+            <span class="label">Vote</span>
+            <h3>Register, check, and find your poll site</h3>
+            <p>Confirm your registration and party enrollment before deadlines. Party enrollment decides which primary you can vote in.</p>
+            <a class="go" href="https://voterlookup.elections.ny.gov/" target="_blank" rel="noopener">NYS voter lookup</a>
+          </div>
+          <div class="involve-card">
+            <span class="label">Talk</span>
+            <h3>Grab a coffee or a call</h3>
+            <p>Not sure where you fit? Book 45 minutes and we can figure it out together.</p>
+            <a class="go" href="https://calendly.com/monroedemocrats/45min" target="_blank" rel="noopener">Schedule time</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block block-raised" id="about">
+      <div class="wrap about-grid">
+        <div class="reveal">
+          <div class="label">My Background</div>
+          <h2 style="margin:.6rem 0 1.1rem;font-size:clamp(1.45rem,2.7vw,1.9rem)">From Highland Park to the Party office</h2>
+          <p class="pull">"My career goal is to increase the capacity of the government to serve the public fairly and efficiently."</p>
+          <p style="margin-top:1.1rem">Born in Rochester's Highland Park neighborhood, raised in a family that treated community and connection as first principles. Genesee Community Charter School and the School of the Arts shaped an early commitment to civic life; American University and a gap year in Israel sharpened it into a career.</p>
+          <p>From the Monroe County Democratic Committee, to the Board of Elections, to President of Monroe County Young Democrats, and now back to the Committee as Executive Director. Same goal throughout: a bigger, better party, built on the work of those who came before.</p>
+          <div class="cta-row"><a class="btn" href="/about/">Read the full background &rarr;</a></div>
+        </div>
+        <aside class="fact-block reveal">
+          <div class="label" style="margin-bottom:.8rem">At a Glance</div>
+          <div class="fact-row"><span class="k">Current role</span><span class="v">Executive Director, MCDC</span></div>
+          <div class="fact-row"><span class="k">Since</span><span class="v mono">Jul 2025</span></div>
+          <div class="fact-row"><span class="k">Prior</span><span class="v">Monroe Co. Board of Elections</span></div>
+          <div class="fact-row"><span class="k">Education</span><span class="v">American University, '20</span></div>
+          <div class="fact-row"><span class="k">Certificate</span><span class="v">MCC Paralegal, '24</span></div>
+          <div class="fact-row"><span class="k">Based in</span><span class="v">Rochester, NY</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="block" id="notes">
+      <div class="wrap">
+        <div class="block-head reveal">
+          <h2>Field Notes</h2>
+          <span class="label">Briefings and Reflections</span>
+        </div>
+        <ul class="notes-list reveal" id="home-notes">
+          <li data-kind="Essay"><a class="note-card" href="/field-notes/f/keeping-new-york-blue-one-relationship-at-a-time/"><span class="note-dot essay" aria-hidden="true"></span><span class="note-date">Jul 31, 2026</span><span class="note-body"><span class="note-tag essay">Essay</span><h3>Keeping New York Blue, One Relationship at a Time</h3><p>Right now, I am sitting in the Adirondacks, wine in hand, trying to soak up a few more hours of quiet before I get in the car and head down to Long Island for the New...</p></span><span aria-hidden="true"></span></a></li>
+          <li data-kind="Essay"><a class="note-card" href="/field-notes/f/nine-weeks-in-building-systems-creating-opportunities-and-aski/"><span class="note-dot essay" aria-hidden="true"></span><span class="note-date">Sep 13, 2025</span><span class="note-body"><span class="note-tag essay">Essay</span><h3>Nine Weeks In...</h3><p>Building Systems, Creating Opportunities, and Asking for Your Support!</p></span><span aria-hidden="true"></span></a></li>
+          <li data-kind="Essay"><a class="note-card" href="/field-notes/f/end-of-chapter/"><span class="note-dot essay" aria-hidden="true"></span><span class="note-date">Jul 11, 2025</span><span class="note-body"><span class="note-tag essay">Essay</span><h3>End of Chapter</h3><p>Hot Take of the Day: Sometimes, stepping back is the most strategic thing you can do.</p></span><span aria-hidden="true"></span></a></li>
+          <li data-kind="Essay"><a class="note-card" href="/field-notes/f/what-i-do-and-don%E2%80%99t-do-at-the-board-of-elections/"><span class="note-dot essay" aria-hidden="true"></span><span class="note-date">Jun 15, 2025</span><span class="note-body"><span class="note-tag essay">Essay</span><h3>What I Do (and Don’t Do) at the Board of Elections</h3><p>After sharing some thoughts about my organizing work in my last post, I wanted to talk about another part of what I do, my current day job at the Monroe County Board...</p></span><span aria-hidden="true"></span></a></li>
+          <li data-kind="Essay"><a class="note-card" href="/field-notes/f/building-power-one-young-democrat-at-a-time/"><span class="note-dot essay" aria-hidden="true"></span><span class="note-date">Jun 14, 2025</span><span class="note-body"><span class="note-tag essay">Essay</span><h3>Building Power, One Young Democrat at a Time</h3><p>I would like to acknowledge something I consider a personal failure. I mostly stay quiet online. Part of that is the nature of my work at the Board of Elections; I’ve...</p></span><span aria-hidden="true"></span></a></li>
+          <li data-kind="Essay"><a class="note-card" href="/field-notes/f/two-books-and-a-great-work-that-has-impacted-you-250-words/"><span class="note-dot essay" aria-hidden="true"></span><span class="note-date">Dec 20, 2021</span><span class="note-body"><span class="note-tag essay">Essay</span><h3>Two books and a great work that has impacted you (250 words)</h3><p>Sir Arthur Conan Doyle’s &quot;The Complete Works of Sherlock Holmes&quot; helped me explore the ideas of criminal justice through the investigations that the...</p></span><span aria-hidden="true"></span></a></li>
+        </ul>
+        <div class="cta-row"><a class="btn" href="/field-notes/">All 17 Field Notes &rarr;</a></div>
+      </div>
+    </section>
+
+    <section class="voter">
+      <div class="wrap">
+        <div>
+          <h2>Not sure you're registered?</h2>
+          <p>Check your registration, party enrollment, and poll site with the New York State Board of Elections voter lookup.</p>
+        </div>
+        <a class="btn" href="https://voterlookup.elections.ny.gov/" target="_blank" rel="noopener">Check registration</a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <p>&copy; <span id="year">2026</span> Avi Presberg. All rights reserved. Thanks for visiting my site!</p>
-      <ul>
-        <li><a href="https://www.linkedin.com/in/avraham-presberg" rel="me noopener" target="_blank">LinkedIn</a></li>
-        <li><a href="mailto:avi.presberg@gmail.com">Email</a></li>
-        <li><a href="/contact-me/">Contact</a></li>
-      </ul>
+  <footer>
+    <div class="wrap">
+      <div class="stamp">
+        <div class="stamp-links">
+          <a href="https://www.linkedin.com/in/avraham-presberg" target="_blank" rel="me noopener">LinkedIn</a>
+          <a href="https://calendly.com/monroedemocrats/45min" target="_blank" rel="noopener">Schedule a call</a>
+          <a href="/field-notes/">Field Notes</a>
+          <a href="/contact-me/">Contact</a>
+        </div>
+        <div class="stamp-meta">&copy; <span data-year>2026</span> Avi Presberg &middot; Rochester, NY</div>
+      </div>
     </div>
   </footer>
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-    const t = document.querySelector(".nav-toggle"), n = document.getElementById("site-nav");
-    t.addEventListener("click", () => { const o = n.classList.toggle("open"); t.setAttribute("aria-expanded", o); });
-  </script>
 </body>
 </html>
