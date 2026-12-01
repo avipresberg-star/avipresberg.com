@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Education | Avi Presberg</title>
+  <meta name="description" content="Avi Presberg's education: American University, the Hebrew University of Jerusalem through Nativ, and Rochester schools.">
+  <meta name="theme-color" content="#1F4E79">
+  <link rel="canonical" href="https://avipresberg.com/education/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Education | Avi Presberg">
+  <meta property="og:description" content="Avi Presberg's education: American University, the Hebrew University of Jerusalem through Nativ, and Rochester schools.">
+  <meta property="og:url" content="https://avipresberg.com/education/">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/">Avi <span>Presberg</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/education/" aria-current="page">Education</a></li>
+        <li><a href="/field-notes/">Field Notes</a></li>
+        <li><a href="/contact-me/">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Education</p>
+        <h1>Where I've learned</h1>
+        <p class="lede">From Rochester public schools to Washington, DC and Jerusalem.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cards">
+          <div class="card">
+            <h3>Paralegal Program</h3>
+            <p class="meta">Community college, completed 2026</p>
+            <p>Legal research and writing, with a focus that supports my work in election and municipal law.</p>
+          </div>
+          <div class="card">
+            <h3>American University</h3>
+            <p class="meta">Washington, DC &middot; Graduated May 2020</p>
+            <p>Interned on Capitol Hill and was active in campus clubs and the Recreation and Fitness department.</p>
+          </div>
+          <div class="card">
+            <h3>Hebrew University of Jerusalem</h3>
+            <p class="meta">Nativ gap year program</p>
+            <p>A year of study and service in Israel, including volunteering with the local ambulance service.</p>
+          </div>
+          <div class="card">
+            <h3>School of the Arts</h3>
+            <p class="meta">Rochester, NY</p>
+            <p>Rochester City School District's arts magnet school.</p>
+          </div>
+          <div class="card">
+            <h3>Genesee Community Charter School</h3>
+            <p class="meta">Rochester, NY &middot; K to 6</p>
+            <p>Where my path started, in the heart of Rochester.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <h2>Let's connect</h2>
+        <p>Whether it's organizing, civic tech, or grabbing a coffee in Rochester, I'd love to hear from you.</p>
+        <div class="btn-row" style="justify-content:center"><a class="btn btn-primary" href="/contact-me/">Get in touch</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Avi Presberg. All rights reserved.</p>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/avraham-presberg" rel="me noopener" target="_blank">LinkedIn</a></li>
+        <li><a href="mailto:avi.presberg@gmail.com">Email</a></li>
+        <li><a href="/contact-me/">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const t = document.querySelector(".nav-toggle"), n = document.getElementById("site-nav");
+    t.addEventListener("click", () => { const o = n.classList.toggle("open"); t.setAttribute("aria-expanded", o); });
+  </script>
+</body>
+</html>
