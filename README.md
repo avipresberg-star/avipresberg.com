@@ -23,7 +23,7 @@ URLs match the old GoDaddy site, so existing links keep working.
 
 Each page is a standalone `index.html`. The header and footer are repeated in every page, so a nav change means editing all five pages plus `404.html`.
 
-To add a Field Notes post, open `field-notes/index.html`, copy the commented `<li class="card">` example, and link it to either a PDF in `field-notes/files/` or a new page at `field-notes/<slug>/index.html`. Remove the "New writing coming soon" line once the first post is up. Add any new page to `sitemap.xml`.
+Field Notes posts live at `field-notes/f/<slug>/index.html`, the same URLs the GoDaddy blog used. To add a post, copy an existing post folder, change the title, date, tag and body, then add a matching card to the top of the list in `field-notes/index.html`, and add the post to `field-notes/feed.xml` and `sitemap.xml`. Post images go in `assets/img/field-notes/`.
 
 Preview locally:
 

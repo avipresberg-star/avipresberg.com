@@ -120,3 +120,51 @@ section { padding: clamp(3rem, 7vw, 5rem) 0; }
 .site-footer .container { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
 .site-footer a { color: var(--muted); }
 .site-footer ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 1.2rem; }
+
+/* Photos */
+.hero { position: relative; overflow: hidden; }
+.hero.has-bg::after { content: ""; position: absolute; inset: 0; background: url("/assets/img/rochester-watercolor.jpg") center/cover no-repeat; opacity: .28; mix-blend-mode: luminosity; pointer-events: none; }
+.hero .container { position: relative; z-index: 1; }
+.hero-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+.hero-photo { border-radius: 16px; overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,.35); aspect-ratio: 4 / 5; max-width: 380px; justify-self: end; width: 100%; }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+@media (max-width: 760px) { .hero-grid { grid-template-columns: 1fr; } .hero-photo { justify-self: start; max-width: 280px; } }
+
+.photo { border-radius: var(--radius); overflow: hidden; box-shadow: 0 10px 30px rgba(29,39,51,.12); }
+.photo img { width: 100%; height: 100%; object-fit: cover; }
+.photo-tall { aspect-ratio: 4 / 5; }
+.photo-wide { aspect-ratio: 16 / 9; }
+.sticky { position: sticky; top: 92px; }
+.about-grid { display: grid; grid-template-columns: 320px 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: start; }
+@media (max-width: 860px) { .about-grid { grid-template-columns: 1fr; } .about-grid .sticky { position: static; max-width: 300px; } }
+.banner-img { height: clamp(180px, 28vw, 320px); background: url("/assets/img/rochester-watercolor.jpg") center 60%/cover no-repeat; }
+
+/* Field Notes list */
+.post-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.5rem; list-style: none; margin: 0; padding: 0; }
+.post-card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; text-decoration: none; color: var(--ink); transition: box-shadow .15s, transform .15s; height: 100%; }
+.post-card:hover { box-shadow: 0 10px 28px rgba(31,78,121,.12); transform: translateY(-2px); color: var(--ink); }
+.post-card .thumb { aspect-ratio: 16 / 9; background: var(--bg-soft); overflow: hidden; }
+.post-card .thumb img { width: 100%; height: 100%; object-fit: cover; }
+.post-card .body { padding: 1.2rem 1.3rem 1.4rem; }
+.post-card h3 { font-size: 1.12rem; margin: .4rem 0 .5rem; }
+.post-card p { color: var(--muted); font-size: .95rem; margin: 0; }
+.post-card .date { font-size: .82rem; color: var(--muted); }
+.tag { display: inline-block; font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--navy); background: var(--bg-soft); padding: .2rem .6rem; border-radius: 999px; }
+.filter-row { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 2rem; }
+.filter-row button { font: inherit; font-size: .9rem; padding: .45rem 1rem; border-radius: 999px; border: 1px solid var(--line); background: #fff; cursor: pointer; color: var(--muted); }
+.filter-row button[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+
+/* Single post */
+.post-header { padding: clamp(3rem, 7vw, 4.5rem) 0 1.5rem; }
+.post-header h1 { font-size: clamp(2rem, 4.5vw, 2.8rem); max-width: 24ch; }
+.post-header .meta { color: var(--muted); }
+.post-body { max-width: 70ch; font-size: 1.07rem; }
+.post-body figure { margin: 0 0 2rem; }
+.post-body figure img { border-radius: var(--radius); max-height: 560px; width: auto; max-width: 100%; margin-inline: auto; }
+.post-body figure.small img { max-width: 160px; }
+.back-link { display: inline-block; margin-bottom: 1rem; text-decoration: none; font-weight: 500; }
+.post-nav { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1.5rem; max-width: 70ch; }
+.post-nav a { text-decoration: none; max-width: 45%; }
+.post-nav small { display: block; color: var(--muted); }
+.post-card .thumb.contain { display: grid; place-items: center; background: var(--bg-soft); }
+.post-card .thumb.contain img { width: auto; height: 70%; object-fit: contain; }
