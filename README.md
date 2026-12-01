@@ -10,8 +10,10 @@ Personal website of Avi Presberg, hosted on GitHub Pages. Plain HTML and CSS, no
 /education/          Education
 /field-notes/        Writing, essays, briefings
 /contact-me/         Contact links
+/_parked/            Features held back from the live site (not linked)
 /404.html            Not found page
 /assets/css/         Shared stylesheet
+/assets/js/          Shared script (election countdown, nav, Field Notes filter)
 /assets/img/         Favicon and images
 CNAME                Custom domain for GitHub Pages
 .nojekyll            Serve files as-is (skip Jekyll)
@@ -25,21 +27,9 @@ Each page is a standalone `index.html`; shared styles live in `assets/css/style.
 
 Field Notes posts live at `field-notes/f/<slug>/index.html`, the same URLs the GoDaddy blog used. To add a post, copy an existing post folder, change the title, date, tag and body, then add a matching row to the top of the list in `field-notes/index.html` (and to the homepage list if it should appear there), plus `field-notes/feed.xml` and `sitemap.xml`. Post images go in `assets/img/field-notes/`.
 
-## Approval-gated sections
+## Parked features
 
-Two homepage sections are driven by JSON and only ever show entries Avi has approved:
-
-| Section | File | What renders |
-|---|---|---|
-| On My Desk (one-line strip under the hero) | `data/on-my-desk.json` | The newest item with `"status": "approved"` |
-| Current Work (ledger) | `data/current-work.json` | Every item with `"status": "approved"`, sorted by `order` |
-
-Rules:
-
-1. Proposals are added with `"status": "pending"` on a branch and opened as a pull request. Never commit straight to `main`.
-2. Avi approves by setting `"status": "approved"` and `approved_on`, then merging. Merging is the approval.
-3. Anything not `approved` (pending, retired) stays in the file but never shows. If nothing is approved, the section is hidden.
-4. Keep entries short, first person, and free of em or en dashes.
+The On My Desk strip and the Current Work ledger are off the live site until their workflow is settled. Their data, markup, styles and script are kept in `_parked/on-my-desk-and-current-work/`, with notes on how to bring them back. Nothing there is linked or loaded, though GitHub Pages will still serve the files to anyone who types the exact address, and `robots.txt` keeps search engines out of that folder.
 
 ## Election countdown
 
